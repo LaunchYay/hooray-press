@@ -1,0 +1,16 @@
+[package]
+name = "hooray-press"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = ["LaunchYay <https://launchyay.com>"]
+license = "MIT-0"
+description = "Press sheet for a product, with texts counted to fit."
+repository = "https://github.com/LaunchYay/hooray-press"
+keywords = ["press kit", "press release", "launch", "product", "startup", "fact sheet"]
+categories = ["flyer", "office"]
+compiler = "0.12.0"
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"
