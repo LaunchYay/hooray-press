@@ -28,7 +28,7 @@
   assert(unit in ("characters", "words"), message: "unit has to be \"characters\" or \"words\"")
   let words = plain(body)
   words = if words == none { () } else { words.split().filter(word => word != "") }
-  if unit == "words" { words.len() } else { words.join(" ", default: "").clusters().len() }
+  if words.len() == 0 { 0 } else if unit == "words" { words.len() } else { words.join(" ").clusters().len() }
 }
 
 #let quiet = luma(95)
